@@ -1,6 +1,6 @@
 # My Wordlists Collection 1
 
-Wordlists and password dictionaries commonly used in cybersecurity and ethical hacking training, collected in one place for students of [Networkwalks Academy](https://networkwalks.com).
+Wordlists and password dictionaries commonly used in cybersecurity and ethical hacking, collected in one place for [Networkwalks](https://networkwalks.com).
 
 ## Downloads
 
